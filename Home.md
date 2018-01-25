@@ -1,1 +1,1 @@
-![Mercury Pack](https://devcloud.swcoe.ge.com/devspace/download/attachments/1219851397/image2018-1-16%2016%3A25%3A37.png?version=1&modificationDate=1516141567000&api=v2)
+![Merc Pack](https://devcloud.swcoe.ge.com/devspace/download/attachments/1219851397/image2018-1-16%2016%3A25%3A37.png?version=1&modificationDate=1516141567000&api=v2)
