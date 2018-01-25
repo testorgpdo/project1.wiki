@@ -1,1 +1,1 @@
-See ![Unicorn](https://github.com/unicorn.png)
+![Mercury Pack Software](https://devcloud.swcoe.ge.com/devspace/display/YVGSP/Software+Verification+Process?preview=/1219851397/1219851394/image2018-1-16%2016%3A25%3A37.png)
